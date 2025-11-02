@@ -1,0 +1,3 @@
+token={token}
+curl
+'https://api.societe.com/api/v3/entreprise/search?nom=blccccopyrith&token=token'
